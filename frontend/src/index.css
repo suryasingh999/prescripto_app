@@ -1,0 +1,23 @@
+@import "tailwindcss";
+@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@100..900&display=swap');
+
+*{
+  font-family: Outfit;
+}
+
+/* .underline-bar {
+  @apply border-none outline-none h-0.5 bg-primary w-3/5 m-auto hidden;
+} */
+
+/* .active .underline-bar {
+  @apply block;
+} */
+
+
+ .hide-scrollbar::-webkit-scrollbar {  /* defining the scrollbar style named as hide-scrollbar */
+  display: none;
+}
+
+
+
+
