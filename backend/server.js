@@ -12,7 +12,7 @@ import userRouter from './routes/userRoute.js';
 
 //app config
 const app=express();
-const port=4000 || process.env.PORT;
+const port=process.env.PORT || 4000;
 connectDB().then(()=>{           //.then and catch r of no use use here since we r using emmiter ..but for practise i have wrote them here
     console.log("ho gya connect");
 }).catch((error)=>{
